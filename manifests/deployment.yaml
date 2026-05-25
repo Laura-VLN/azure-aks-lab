@@ -17,3 +17,6 @@ spec:
           image: mcr.microsoft.com/azuredocs/aks-helloworld:v1
           ports:
             - containerPort: 80
+          env:
+            - name: TITLE
+              value: "Bienvenue sur le cluster AKS de Laura"
